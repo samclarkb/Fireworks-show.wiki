@@ -1,4 +1,4 @@
-Week 1:
+## Week 1:
 Ik heb gekozen voor de vuurwerk show opdracht, omdat ik denk veel te kunnen leren tijdens deze opdracht. Tot nu toe heb ik CSS alleen gebruikt voor 'saaie' en 'standaard' dingen. Daarmee bedoel ik: positionering, kleur, lettertype, media queries. 
 
 Met deze opdracht hoop ik meer van de volgende dingen te leren:
@@ -19,8 +19,13 @@ De onderstaande code laat zien hoe je doormiddel van pseudo classes een zogenaam
 
 <img src="https://github.com/samclarkb/Fireworks-show/blob/main/images/randomizing.png" width="500">
 
+Het resultaat:
 
-Week 2:
+<img src="https://github.com/samclarkb/Fireworks-show/blob/main/images/pseudoResultaat.png" width="1000">
+
+
+
+## Week 2:
 
 Voor de berg in het landschap heb ik een driehoek nodig. Na het volgen van de mini cursus over vormpjes maken van Sanne, leek mij conic-gradient het meest geschikt hiervoor. De conic-gradient is een vorm waarin er een gradient loopt om het middenpunt.
 
@@ -32,9 +37,9 @@ Door _at 50% 50%_ te gebruiken zorg ik ervoor dat de gradient om het midden van 
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/conic-gradient()
 
-Week 3:
+## Week 3:
 Nu mijn achtergrond bijna af is, ben ik van plan om deze week te beginnen aan het vuurwerk. 
 
 Ik ben begonnen met het zoeken van 
 
-Week 4:
+## Week 4:
