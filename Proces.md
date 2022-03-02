@@ -13,6 +13,8 @@ Deze afbeelding gebruik ik als voorbeeld voor mijn achtergrond:
 
 <img src="https://github.com/samclarkb/Fireworks-show/blob/main/images/inspiratie.png" width="500">
 
+Een van de eerste dingen waarmee ik aan de slag ben gegaan zijn de sterren. Ik hoorde mijn docent (Vasiles) het hebben over randomizing d.m.v. pseudo classes. Omdat ik van plan was om een klein sterren stelsel in mijn achtergrond te implementeren, klonk dit voor mij als nuttige info. 
+
 Week 2:
 
 Voor de berg in het landschap heb ik een driehoek nodig. Na het volgen van de mini cursus over vormpjes maken van Sanne, leek mij conic-gradient het meest geschikt hiervoor. De conic-gradient is een vorm waarin er een gradient loopt om het middenpunt.
