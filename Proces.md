@@ -13,7 +13,12 @@ Deze afbeelding gebruik ik als voorbeeld voor mijn achtergrond:
 
 <img src="https://github.com/samclarkb/Fireworks-show/blob/main/images/inspiratie.png" width="500">
 
-Een van de eerste dingen waarmee ik aan de slag ben gegaan zijn de sterren. Ik hoorde mijn docent (Vasiles) het hebben over randomizing d.m.v. pseudo classes. Omdat ik van plan was om een klein sterren stelsel in mijn achtergrond te implementeren, klonk dit voor mij als nuttige info. 
+Een van de eerste dingen waarmee ik aan de slag ben gegaan zijn de sterren. Ik hoorde mijn docent (Vasiles) het hebben over randomizing d.m.v. pseudo classes. Omdat ik van plan was om een klein sterren stelsel in mijn achtergrond te implementeren, klonk dit voor mij als nuttige info. Ik ben naar Vasilis gegaan voor een uitleg over hoe je een pseudo willekeurig sterren stelsel kan maken.
+
+De onderstaande code laat zien hoe je doormiddel van pseudo classes een zogenaamd willekeurige volgorde van elementen kan maken.
+
+<img src="https://github.com/samclarkb/Fireworks-show/blob/main/images/randomizing.png" width="500">
+
 
 Week 2:
 
