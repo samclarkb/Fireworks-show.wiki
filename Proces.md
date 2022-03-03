@@ -42,4 +42,18 @@ Nu mijn achtergrond bijna af is, ben ik van plan om deze week te beginnen aan he
 
 Ik ben begonnen met het zoeken van 
 
+Deze week ben ik veel tijd verloren aan het maken van een SVG die uiteindelijk niet bruikbaar bleek te zijn. Het witte gedeelde (berg top) van de onderstaande afbeelding had ik in Inkscape gemaakt. Vervolgens heb ik het path van de SVG overgenomen en in mijn CSS bestand gezet. Het eerste probleem waar ik tegen aan liep was het canvas grootte waarin de illustratie stond. Ik heb in het verleden veel met png's gewerkt en daar maakt de canvas grootte niks uit, omdat een PNG een illustratie pakt zonder het canvas. Bij een SVG is dat niet het geval, alleen wist ik dit niet. Uiteindelijk ben ik er niet achtergekomen hoe je een SVG path in CSS kan schalen, dus ben ik overgegaan op een 'normaal' clip-path. 
+
+<img src="https://github.com/samclarkb/Fireworks-show/blob/main/images/BergTopMislukt.png" width="500">
+
+Ik merkte dat mijn CSS file ten opzichte van mijn medestudenten erg lang begon te raken. Nu vind ik dat niet per se erg, maar ik begon ook het overzicht binnen het CSS bestand een beetje kwijt te raken. Wegens deze reden heb ik me verdiept in custom properties. Ik maak veel gebruik van polygon's en omdat ieder coördinaat van een polygon één regel in beslag neemt, heb ik voor iedere polygon die ik meer dan één keer gebruik een custom property aangemaakt.
+
+Dit ziet er als volgt uit:
+
+<img src="https://github.com/samclarkb/Fireworks-show/blob/main/images/customProperties.png" width="500">
+
+
+
+
+
 ## Week 4:
