@@ -57,3 +57,6 @@ Dit ziet er als volgt uit:
 
 
 ## Week 4:
+In de laatste week heb ik één dag de tijd genomen om mijn code door te nemen en twee finishing touches toe te voegen. Ik heb mijn code door genomen (met name de CSS file) om te kijken of ik het allemaal nog wel begreep, gelukkig was dit het geval. Ik heb hier en daar wel nog wat code comments toegevoegd om het voor andere wat leesbaarder te maken. Omdat ik binnen de CSS file alleen maar gebruik maak van type selectors, was het niet duidelijk welk stukje CSS code bij welk deel van de HTML hoorde. Wegens deze rede heb ik boven ieder code blok (CSS) en code comment geplaatst over waar het stuk overgaat.
+
+Wat de finishing touches betreft heb ik en toggle button van de input gemaakt en heb ik het vuurwerk in het water weten te laten reflecteren.
