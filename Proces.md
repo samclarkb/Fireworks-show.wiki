@@ -24,7 +24,6 @@ Het resultaat:
 <img src="https://github.com/samclarkb/Fireworks-show/blob/main/images/pseudoResultaat.png" width="1000">
 
 
-
 ## Week 2:
 
 Voor de berg in het landschap heb ik een driehoek nodig. Na het volgen van de mini cursus over vormpjes maken van Sanne, leek mij conic-gradient het meest geschikt hiervoor. De conic-gradient is een vorm waarin er een gradient loopt om het middenpunt.
@@ -35,7 +34,12 @@ De onderstaande code maakt het mogelijk om een driehoek te maken.
 
 Door _at 50% 50%_ te gebruiken zorg ik ervoor dat de gradient om het midden van de vierkant loopt. De eerste value staat voor de lengte en de tweede value staat voor de breedte. Vervolgens snijd ik het driehoek uit. Door  _transparent 135deg_ te gebruiken snijd ik de rechter kant van de driehoek uit. Omdat het start punt de top van het midden is heb ik 135deg (45 + 90) nodig om het rechter stuk uit te snijden. 
 
-https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/conic-gradient()
+Deze week liep ik ook tegen een vervelende bug aan. Doordat de berg van de weerspiegeling meer ruimte innam dan de 100vh van de body, kreeg ik een lelijke witruimte aan de onderkant van de pagina (zie onderstaande foto). Na een tijdje met dit probleem gezeten te hebben, wees een klasgenoot (Danny) mij erop dat ik overflow zou kunnen gebruiken. Na mij hierin verdiept te hebben ben ik met een oplossing gekomen. Door overflow-y: hidden en 100vh op de container te zetten zorg je er in deze situatie voor dat het niet mogelijk is om te scrollen.
+
+<img src="https://github.com/samclarkb/Fireworks-show/blob/main/images/overflow.png" width="500">
+(Deze foto is op een later moment gemaakt, omdat ik vergeten was om hier een foto van te maken)
+
+
 
 ## Week 3:
 Nu mijn achtergrond bijna af is, ben ik van plan om deze week te beginnen aan het vuurwerk. 
