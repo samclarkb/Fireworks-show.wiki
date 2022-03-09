@@ -52,8 +52,25 @@ Dit ziet er als volgt uit:
 
 <img src="https://github.com/samclarkb/Fireworks-show/blob/main/images/customProperties.png" width="500">
 
+Ik heb deze week ook de sommige sterren laten flikkeren. Ik heb dit resultaat behaald door wederom pseudo classes te gebruiken. Door de pseudo classes creëer ik een, op wat lijkt willekeurige, tijdlijn van flikkerende sterren. Ik heb één 'sterrenAnimatie' keyframe aangemaakt en die heb ik meerdere keren aangeroepen. Door per pseudo class van animation-delay en animation-time te veranderen krijg je het willekeurige effect.
 
+``` CSS
+body > div > div:first-of-type ul li:nth-of-type(4n) {
+	width: 0.05vw;
+	height: 0.05vw;
+	transform: translate(1200% 800%);
+	animation: sterrenAnimatie 1.75s ease-in-out infinite;
+	animation-delay: 0.25s;
+}
 
+body > div > div:first-of-type ul li:nth-of-type(5n) {
+	width: 0.2vw;
+	height: 0.2vw;
+	animation: sterrenAnimatie 2s ease-in-out infinite;
+	animation-delay: 0.6s;
+	transform: translate(700%, -1000%);
+}
+``` 
 
 
 ## Week 4:
@@ -63,8 +80,36 @@ Wat de finishing touches betreft heb ik en toggle button van de input gemaakt en
 
 <img src="https://github.com/samclarkb/Fireworks-show/blob/main/images/vuurwerkWeerspiegeling.png" width="800">
 
-Om de input wat meer op te laten vallen heb ik er een toggle button van gemaakt. Dit was veel makkelijker dan dat ik voorhand dacht.
+Nadat ik het voor elkaar had gekregen om het vuurwerk te laten reflecteren in het water, moest ik ook de vuurpijlen laten reflecteren. al gauw liep ik tegen een probleem op (zie afbeelding hieronder).
+Zoals je ziet vloog de vuurpijl over de weerspiegelende bergen. Dit had ermee te maken dat de vuurpijl lager in de DOM staat dan dat de omringende bergen staan. Na een tijdje klooien kwam ik tot de oplossing om een extra coördinaat aan de keyframes toe te voegen. 
+
+<img src="https://github.com/samclarkb/Fireworks-show/blob/main/images/pijlWeerspiegeling.png" width="300">
+
+``` CSS
+@keyframes luchtInWeeerspiegeling2 {
+	0%,
+	45% {
+		transform: translate(40vw, -17vw);
+		opacity: 0;
+	}
+	50% {
+		opacity: 0;
+	}
+	95% {
+		transform: translate(40vw, -1.75vw);
+		opacity: var(--weerspiegeling);
+	}
+	96%,
+	100% {
+		transform: translateY(40vw, -1.75vw);
+		opacity: 0%;
+	}
+}
+```
+
+Om de input wat meer op te laten vallen heb ik er een toggle button van gemaakt:
 
 <img src="https://github.com/samclarkb/Fireworks-show/blob/main/images/toggleButton.png" width="300">
+
 
 
