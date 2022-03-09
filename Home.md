@@ -1,1 +1,1 @@
-[Hier](https://github.com/samclarkb/Fireworks-show/wiki/Proces) lees je mijn procesverslag!
+[Hier](https://github.com/samclarkb/Fireworks-show/wiki/Proces) vind je mijn procesverslag!
