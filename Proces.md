@@ -37,6 +37,7 @@ Door _at 50% 50%_ te gebruiken zorg ik ervoor dat de gradient om het midden van 
 Deze week liep ik ook tegen een vervelende bug aan. Doordat de berg van de weerspiegeling meer ruimte innam dan de 100vh van de body, kreeg ik een lelijke witruimte aan de onderkant van de pagina (zie onderstaande foto). Na een tijdje met dit probleem gezeten te hebben, wees een klasgenoot (Danny) mij erop dat ik overflow zou kunnen gebruiken. Na mij hierin verdiept te hebben ben ik met een oplossing gekomen. Door overflow-y: hidden en 100vh op de container te zetten zorg je er in deze situatie voor dat het niet mogelijk is om te scrollen.
 
 <img src="https://github.com/samclarkb/Fireworks-show/blob/main/images/overflow.png" width="500">
+
 (Deze foto is op een later moment gemaakt, omdat ik vergeten was om hier een foto van te maken)
 
 
